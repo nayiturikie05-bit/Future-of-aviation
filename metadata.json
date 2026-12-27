@@ -1,0 +1,6 @@
+{
+  "name": "Future of Aviation",
+  "description": "Global aerospace and smart flight technology ecosystem connecting airlines, airports, next-generation aircraft, AI aviation tools, pilot training, engineering labs, drones, spaceflight, and a verified B2B marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
